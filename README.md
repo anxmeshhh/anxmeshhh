@@ -36,5 +36,5 @@
 </p>
 
 <p align="center">
-<sub>Header photo: <a href="https://commons.wikimedia.org/wiki/File:BMW_M4_(G82)_IMG_5391.jpg">Alexander Migl</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped, graded and number plate pixelated.</sub>
+<sub>Header photo: <a href="https://commons.wikimedia.org/wiki/File:BMW_M4_(G82)_IMG_5391.jpg">Alexander Migl</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped, number plate pixelated and regraded into a night garage scene with added lighting; the edited photo is shared under the same license.</sub>
 </p>
